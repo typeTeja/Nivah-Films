@@ -34,7 +34,7 @@ export function Header() {
         </nav>
         <div className="flex flex-1 items-center justify-end space-x-2">
             <Button asChild>
-                <Link href="/copy-generator">AI Copywriter</Link>
+                <Link href="/#contact">Contact Us</Link>
             </Button>
         </div>
       </div>
