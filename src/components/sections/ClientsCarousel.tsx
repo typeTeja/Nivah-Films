@@ -6,12 +6,12 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faChevronLeft, faChevronRight } from "@fortawesome/free-solid-svg-icons";
 
 const clientLogos = [
-  "/Images/Cmr.png",
-  "/Images/akshara.png",
-  "/Images/Kapilgroup.png",
-  "/Images/p&g.png",
-  "/Images/suvarnabhumi.png",
-  "/Images/swethafoods.png",
+  "/images/Cmr.png",
+  "/images/akshara.png",
+  "/images/Kapilgroup.png",
+  "/images/p&g.png",
+  "/images/suvarnabhumi.png",
+  "/images/swethafoods.png",
 ];
 
 export default function ClientCarousel() {

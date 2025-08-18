@@ -54,7 +54,7 @@ export function Contact() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div>
             <div>
-            <h2 className="text-4xl md:text-5xl font-bold font-headline">Let's Create Together</h2>
+            <h2 className="text-4xl md:text-5xl font-bold font-headline text-white">Let's Create Together</h2>
             <p className="mt-4 text-lg text-muted-foreground">
               Have a project in mind? We'd love to hear about it. Fill out the form, and we'll get back to you to discuss how we can bring your vision to life.
             </p>
@@ -153,7 +153,7 @@ export function Contact() {
                         </FormItem>
                       )}
                     />
-                    <Button type="submit" className="w-full bg-gray-300 hover:bg-gray-500 hover:text-black" disabled={form.formState.isSubmitting}>
+                    <Button type="submit" className="w-full bg-gray-300 " disabled={form.formState.isSubmitting}>
                       Send Message
                     </Button>
                   </form>
