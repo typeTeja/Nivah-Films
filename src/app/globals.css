@@ -69,12 +69,30 @@ body {
     --ring: 0 0% 100%;
   }
 }
- 
+ /* Apply the gradient background */
+/* body {
+  background: hsla(354, 95%, 24%, 1);
+  background: linear-gradient(
+    90deg,
+    hsla(354, 95%, 24%, 1) 0%,
+    hsla(234, 70%, 24%, 1) 100%
+  );
+  background: -moz-linear-gradient(
+    90deg,
+    hsla(354, 95%, 24%, 1) 0%,
+    hsla(234, 70%, 24%, 1) 100%
+  );
+  background: -webkit-linear-gradient(
+    90deg,
+    hsla(354, 95%, 24%, 1) 0%,
+    hsla(234, 70%, 24%, 1) 100%
+  );
+  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#76030F", endColorstr="#121B67", GradientType=1);
+} */
 @layer base {
   * {
     @apply border-border;
-  }
-  body {
-    @apply bg-background text-foreground;
+  
   }
 }
+
